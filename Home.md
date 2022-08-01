@@ -1,6 +1,7 @@
 Welcome to the riftOnLinux wiki!
 
-To make Ubuntu desktop visible:
+To make Ubuntu desktop visible:  
+https://wiki.archlinux.org/title/Kernel_mode_setting  
 
 (add user to sudoers file?)  
 sudo su root  
