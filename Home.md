@@ -1,6 +1,7 @@
 Welcome to the riftOnLinux wiki!
 
 To make Ubuntu desktop visible:  
+(does not seem to work in tty)  
 https://wiki.archlinux.org/title/Kernel_mode_setting  
 
 riftDriverPi  
